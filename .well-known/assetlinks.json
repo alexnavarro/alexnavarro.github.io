@@ -1,0 +1,13 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.lucf15.restorecredentials",
+      "sha256_cert_fingerprints": ["00:51:F3:AB:38:6C:D5:91:5B:37:29:C2:7F:4D:B5:A3:3A:95:59:93:6E:52:9B:86:F6:B0:EE:50:9B:86:0E:AF"]
+    }
+  }
+]
