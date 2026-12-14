@@ -7,7 +7,7 @@
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.lucf15.restorecredentials",
-      "sha256_cert_fingerprints": ["00:51:F3:AB:38:6C:D5:91:5B:37:29:C2:7F:4D:B5:A3:3A:95:59:93:6E:52:9B:86:F6:B0:EE:50:9B:86:0E:AF"]
+      "sha256_cert_fingerprints": ["73:EA:FF:30:9C:DC:53:2A:5F:99:0A:C2:CB:E4:6E:8F:98:0B:9B:9E:7E:5D:B6:16:C0:8D:96:CA:06:A4:DE:A5"]
     }
   }
 ]
